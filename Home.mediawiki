@@ -6,7 +6,7 @@ Idea Proposal
 
 The 2015 themes are:
 
-* Learning apps for small children (< 10 years old)*
+* Learning apps for small children (< 10 years old)
 * Internet of Things for Pace University
 * Sport apps for Pace athletics
 * Android wear app
