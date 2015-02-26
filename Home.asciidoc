@@ -11,7 +11,7 @@ The 2015 themes are:
 * Sport apps for Pace athletics
 * Android wear app
 
-1. What is the name of the app you want to develop? (Tentative name)
+= 1. What is the name of the app you want to develop? (Tentative name)
 
 What’s Around
 
