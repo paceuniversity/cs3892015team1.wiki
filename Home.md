@@ -45,16 +45,17 @@ It is personalized for the children’s environment, and utilizes familiarity to
 
 ### 9 - What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time and on budget? Identify 4 to 6 risks that are relevant in your case.
 
-•	None of us have extensive Android experience
-•	Setting up the Android Dev Environment/repairing the Android dev environment
-•	Using phone features (saving to phone memory, accessing camera, selecting picture from gallery…)
-•	Version support
-•	Creating an interface for a variety of sizes of devices
+* None of us have extensive Android experience
+* Setting up the Android Dev Environment/repairing the Android dev environment
+* Using phone features (saving to phone memory, accessing camera, selecting picture from gallery…)
+* Version support
+* Creating an interface for a variety of sizes of devices
 
 
 ### 10 - What similar apps exist on the market? (at least 5 apps)
-Object Identification from I Can Do Apps
-Spelling for Children
-Kids Learn to Read Free
-Vocabulary Spelling City
-Learning Letters Puppy
+
+* Object Identification from I Can Do Apps
+* Spelling for Children
+* Kids Learn to Read Free
+* Vocabulary Spelling City
+* Learning Letters Puppy
