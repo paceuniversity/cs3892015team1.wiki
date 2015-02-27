@@ -2,14 +2,9 @@
 
 ## Team 1 - Conte, Kravette, Leite Paes da Costa, Gauthier 
 
-## Idea Proposal 
-
-The 2015 themes are:
+## Theme
 
 * Learning apps for small children
-* Internet of Things for Pace University
-* Sport apps for Pace athletics
-* Android wear app
 
 ### 1 - What is the name of the app you want to develop? (Tentative name)
 
