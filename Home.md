@@ -2,6 +2,8 @@
 
 ## Team 1 - Conte, Kravette, Leite Paes da Costa, Gauthier 
 
+# Idea Proposal
+
 ## Theme
 
 * Learning apps for small children
