@@ -2,6 +2,8 @@
 
 ## Team 1 - Conte, Kravette, Leite Paes da Costa, Gauthier 
 
+![Team1](https://farm9.staticflickr.com/8567/16498062577_8f89c9e484.jpg)
+
 # Idea Proposal
 
 ## Theme
