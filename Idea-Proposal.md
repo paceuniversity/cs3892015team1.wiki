@@ -1,5 +1,3 @@
-# Idea Proposal for Android App
-
 ## Theme
 
 * Learning apps for small children
