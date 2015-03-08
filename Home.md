@@ -10,3 +10,20 @@
 
 [[Click here|https://github.com/paceuniversity/cs3892015team1/wiki/Idea-Proposal]]
 
+## Product Backlog
+
+## Architecture & Design
+
+## Content
+
+## Scrums
+
+## Demo & Retrospectives
+
+## Process Description
+
+## Communications
+
+## Calendar
+
+## Tools
