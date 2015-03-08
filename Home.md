@@ -1,9 +1,12 @@
-# Welcome to the cs3892015team1 wiki!
+# What's Around
 
 ## Team 1 - Conte, Kravette, Leite Paes da Costa, Gauthier 
 
 ![Team1](https://farm9.staticflickr.com/8567/16498062577_8f89c9e484.jpg)
 
-# Idea Proposal for Android App
+## Short Description
+
+## Idea Proposal for Android App
 
 [[Click here|https://github.com/paceuniversity/cs3892015team1/wiki/Idea-Proposal]]
+
