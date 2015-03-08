@@ -20,6 +20,8 @@
 
 ## Demo & Retrospectives
 
+## Testing
+
 ## Process Description
 
 ## Communications
