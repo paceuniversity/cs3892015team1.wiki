@@ -15,7 +15,7 @@
 
 ## Product Backlog
 
-[Google Doc Spreadsheet](https://docs.google.com/spreadsheets/d/1c4e2FJ6KPK93CcAgATi1v-EtxxOQynXvNyOGm3q1k0U/edit#gid=0)
+[Google Doc Spreadsheet](https://docs.google.com/spreadsheets/d/1c4e2FJ6KPK93CcAgATi1v-EtxxOQynXvNyOGm3q1k0U/edit?usp=sharing)
 
 [Issues](https://github.com/paceuniversity/cs3892015team1/issues?q=is%3Aissue+label%3A%22User+Story%22+)
 
