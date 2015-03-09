@@ -6,6 +6,8 @@
 
 ## Short Description
 
+[[Click here|https://github.com/paceuniversity/cs3892015team1/wiki/Short-Description]]
+
 ## Idea Proposal for Android App
 
 [[Click here|https://github.com/paceuniversity/cs3892015team1/wiki/Idea-Proposal]]
