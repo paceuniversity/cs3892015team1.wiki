@@ -54,6 +54,8 @@
 
 [Issues](https://github.com/paceuniversity/cs3892015team1/issues?q=is%3Aissue+label%3A%22User+Story%22+)
 
+[Team 2's Evaluation of Our Backlog (March 10)](https://docs.google.com/document/d/1woJXzZGgqymAbR4lJcDakuKbryayUm2OKlygbwRvb1c/edit)
+
 ## Architecture & Design
 
 ## Content
