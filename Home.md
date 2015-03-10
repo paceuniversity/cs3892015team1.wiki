@@ -34,5 +34,9 @@
 ## Communications
 
 ## Calendar
-
+[Click here](https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
 ## Tools
+
+- Android Studio
+- Google Docs
+- Post-its
