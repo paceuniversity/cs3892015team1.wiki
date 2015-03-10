@@ -5,6 +5,41 @@
 
 ![Team1](https://farm9.staticflickr.com/8567/16498062577_8f89c9e484.jpg)
 
+<table>
+    <tr>
+       <th colspan="4">Roles</th>
+    </tr>
+    <tr>
+       <td></td>
+       <td>Sprint 1</td>
+       <td>Sprint 2</td>
+       <td>Sprint 3</td>
+    </tr>
+    <tr>
+       <td>Conte</td>
+       <td>Developer</td>
+       <td>-</td>
+       <td>-</td>
+    </tr>
+    <tr>
+      <td>Kravette</td>
+      <td>Developer</td>
+      <td>-</td>
+      <td>-</td>
+   </tr>
+   <tr>
+      <td>Leite Paes da Costa</td>
+      <td>Scrum Master</td>
+      <td>-</td>
+      <td>-</td>
+   </tr>
+   <tr>
+      <td>Gauthier</td>
+      <td>Product Owner</td>
+      <td>-</td>
+      <td>-</td>
+   </tr>
+</table>
 ## Short Description
 
 [[Click here|https://github.com/paceuniversity/cs3892015team1/wiki/Short-Description]]
