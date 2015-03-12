@@ -1,7 +1,7 @@
 # What's Around 
  An app that teaches children object identification, reading, and writing with pictures taken in their environment.
 
-## Team 1 - [Conte](mailto:mcondave@gmail.com), Kravette, [Leite Paes da Costa](mailto:lpcluizhenrique@gmail.com), [Gauthier](mailto:juliegauthiernyc@gmail.com) 
+## Team 1 - [Conte](mailto:mcondave@gmail.com), [Kravette](mailto:kkravette@gmail.com), [Leite Paes da Costa](mailto:lpcluizhenrique@gmail.com), [Gauthier](mailto:juliegauthiernyc@gmail.com) 
 
 ![Team1](https://farm9.staticflickr.com/8567/16498062577_8f89c9e484.jpg)
 
