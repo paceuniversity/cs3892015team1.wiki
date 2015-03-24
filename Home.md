@@ -58,6 +58,8 @@
 
 ## Architecture & Design
 
+![Preliminary Architecture](https://www.flickr.com/photos/131512879@N02/16915605502)
+
 ## Content
 
 ## Scrums
