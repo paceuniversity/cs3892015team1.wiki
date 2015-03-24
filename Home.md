@@ -79,3 +79,8 @@
 - Android Studio
 - Google Docs
 - Post-its
+- Java for Android
+- Github Repository
+- Github Issues
+- Photoshop
+- Pen and Paper
