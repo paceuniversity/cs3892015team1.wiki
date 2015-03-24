@@ -58,7 +58,7 @@
 
 ## Architecture & Design
 
-![Preliminary Architecture](https://www.flickr.com/photos/131512879@N02/16915605502)
+![Preliminary Architecture](https://farm8.staticflickr.com/7585/16915605502_95b059f131.jpg)
 
 ## Content
 
