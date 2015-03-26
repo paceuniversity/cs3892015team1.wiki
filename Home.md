@@ -65,6 +65,8 @@
 
 ## Scrums
 
+## Sprint Planning
+
 [Sprint 1](https://github.com/paceuniversity/cs3892015team1/wiki/Sprint-1)
 
 ## Demo & Retrospectives
