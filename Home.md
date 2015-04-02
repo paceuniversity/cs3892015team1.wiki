@@ -61,6 +61,8 @@
 ![Preliminary Architecture](https://farm8.staticflickr.com/7585/16915605502_95b059f131.jpg)
 
 ![App Flow](https://farm9.staticflickr.com/8750/16891059916_7162fb96de.jpg)
+
+![Parent_View](https://farm8.staticflickr.com/7618/17005832961_b01be28e40.jpg)
 ## Content
 
 ## Scrums
