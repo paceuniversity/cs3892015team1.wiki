@@ -77,6 +77,8 @@
 
 ## Demo & Retrospectives
 
+[Demo 1](https://youtu.be/PWd9CugYgaA)
+
 ## Testing
 
 ## Process Description
