@@ -3,7 +3,7 @@
 
 ## Team 1 - [Conte](mailto:mcondave@gmail.com), [Kravette](mailto:kkravette@gmail.com), [Leite Paes da Costa](mailto:lpcluizhenrique@gmail.com), [Gauthier](mailto:juliegauthiernyc@gmail.com) 
 
-![Team1](https://farm9.staticflickr.com/8730/17006817525_445730df5e.jpg)
+![Team1](https://farm9.staticflickr.com/8685/16384428144_8dd0d4a8d7.jpg)
 
 <table>
     <tr>
