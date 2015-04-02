@@ -63,6 +63,8 @@
 ![App Flow](https://farm9.staticflickr.com/8750/16891059916_7162fb96de.jpg)
 
 ![Parent_View](https://farm8.staticflickr.com/7618/17005832961_b01be28e40.jpg)
+
+![Child_View](https://farm8.staticflickr.com/7591/17005361642_3d731343d1.jpg)
 ## Content
 
 ## Scrums
