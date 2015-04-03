@@ -5,11 +5,13 @@ The goal was to create a working prototype of our app. We wanted to implement th
 ## Number of stories
 
 Planned: 3
+
 Implemented: 2.5
 
 ## Velocity
 
 Planned: 28
+
 Actual: 23
 
 ## Sprint Retrospective 
