@@ -76,7 +76,7 @@
 
 ## Sprint Planning
 
-[Sprint 1](https://github.com/paceuniversity/cs3892015team1/wiki/Sprint-1)
+[Sprint 1](https://docs.google.com/document/d/1s0Z6ql-jRxsqnUQnmATceW77XeGJEMUlJi7hg6ofZPI)
 
 [Sprint 2](https://docs.google.com/document/d/1vZMQ7pycBtWOG74_cmZZEbi-Z592Xjol5fny3sFqnWs)
 
