@@ -92,7 +92,7 @@
 
 ## Communications
 
-### Sprint 1
+#### Sprint 1
 
 Our communication was based on email and face-to-face conversations.
 
