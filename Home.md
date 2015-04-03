@@ -69,6 +69,10 @@
 
 ## Scrums
 
+[Scrumm Meeting - 3/26](https://docs.google.com/document/d/18s1YchbOeUFdyEEEj61Rcb2o5gyNZx_7C2LBkvvTT7Q)
+
+[Scrumm Meeting - 3/31](https://docs.google.com/document/d/1lHBSDvJPJ7BRREG1LHSeM2mJsE7Hc_BNCeikCYeFAh0)
+
 ## Sprint Planning
 
 [Sprint 1](https://github.com/paceuniversity/cs3892015team1/wiki/Sprint-1)
