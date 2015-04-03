@@ -83,7 +83,7 @@
 ## Demo & Retrospectives
 
 #### Sprint 1
-[Demo 1](https://youtu.be/PWd9CugYgaA)
+[Demo](https://youtu.be/PWd9CugYgaA)
 
 ## Testing
 
