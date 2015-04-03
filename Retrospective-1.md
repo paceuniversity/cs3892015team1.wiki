@@ -32,5 +32,5 @@ The Product Backlog did not change.
 
 ## Statistics from GitHub
 
-[Click here](https://github.com/paceuniversity/cs3892015team1/graphs/contributors)
+[Click here](https://github.com/paceuniversity/cs3892015team1/graphs/contributors?from=2015-03-22&to=2015-04-02&type=c)
 
