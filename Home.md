@@ -83,7 +83,7 @@
 ## Demo & Retrospectives
 
 #### Sprint 1
-[Demo](https://youtu.be/PWd9CugYgaA)
+[Demo](https://github.com/paceuniversity/cs3892015team1/wiki/Demo-1)
 
 ## Testing
 
