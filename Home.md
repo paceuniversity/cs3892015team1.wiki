@@ -69,9 +69,9 @@
 
 ## Scrums
 
-[Scrumm Meeting - 3/26](https://docs.google.com/document/d/18s1YchbOeUFdyEEEj61Rcb2o5gyNZx_7C2LBkvvTT7Q)
+[Scrum Meeting - 3/26](https://docs.google.com/document/d/18s1YchbOeUFdyEEEj61Rcb2o5gyNZx_7C2LBkvvTT7Q)
 
-[Scrumm Meeting - 3/31](https://docs.google.com/document/d/1lHBSDvJPJ7BRREG1LHSeM2mJsE7Hc_BNCeikCYeFAh0)
+[Scrum Meeting - 3/31](https://docs.google.com/document/d/1lHBSDvJPJ7BRREG1LHSeM2mJsE7Hc_BNCeikCYeFAh0)
 
 ## Sprint Planning
 
