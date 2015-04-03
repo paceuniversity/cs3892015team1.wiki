@@ -1,8 +1,8 @@
-## Sprint goal
+## Sprint Goal
 
 The goal was to create a working prototype of our app. We wanted to implement the ability for a user to take photos, associate a word with those photos, and then browse the photos in a gallery.
 
-## Number of stories
+## Number of User Stories
 
 Planned: 3
 
@@ -18,13 +18,16 @@ Actual: 23
 
 #### What should the team start doing? 
 
-We should try to work together more often. That might help communication and give everyone in the team a better 
+We should try to work together more often, have more meetings. That might help communication and give everyone in the team a better 
 understanding of the final project.
 
 #### What should the team stop doing?
-       
+
+We should stop communicate by email and put in practice a more effective way of virtual communication.
+
 #### What should the team continue doing?
 
+Keep refactoring the code and find the best solutions for storing data and other concerns.
 
 ## Evolution of Product Backlog
 
