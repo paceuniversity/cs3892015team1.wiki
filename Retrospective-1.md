@@ -35,6 +35,8 @@ The Product Backlog did not change.
 
 ## Burndown chart for the sprint
 
+[Click Here](https://docs.google.com/spreadsheets/d/1ozupczRg-Ioi2Hsrq6eKuFCyY6WioQ3lE4yz8DzqREg/edit#gid=1177287310)
+
 ## Statistics from GitHub
 
 [Click here](https://github.com/paceuniversity/cs3892015team1/graphs/contributors?from=2015-03-22&to=2015-04-02&type=c)
