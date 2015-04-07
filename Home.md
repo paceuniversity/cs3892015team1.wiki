@@ -18,25 +18,25 @@
     <tr>
        <td>Conte</td>
        <td>Developer</td>
-       <td>-</td>
+       <td>Developer</td>
        <td>-</td>
     </tr>
     <tr>
       <td>Kravette</td>
       <td>Developer</td>
-      <td>-</td>
+      <td>Developer</td>
       <td>-</td>
    </tr>
    <tr>
       <td>Leite Paes da Costa</td>
       <td>Scrum Master</td>
-      <td>-</td>
+      <td>Scrum Master</td>
       <td>-</td>
    </tr>
    <tr>
       <td>Gauthier</td>
       <td>Product Owner</td>
-      <td>-</td>
+      <td>Product Owner</td>
       <td>-</td>
    </tr>
 </table>
