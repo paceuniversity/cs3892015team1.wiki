@@ -58,7 +58,7 @@
 
 ## Architecture & Design
 
-[Architecture and Design](https://github.com/paceuniversity/cs3892015team1/wiki/ArchitectureAndDesign)
+[Architecture and Design](https://github.com/paceuniversity/cs3892015team1/wiki/Architecture-And-Design)
 
 ## Content
 [APK](https://drive.google.com/file/d/0B4fH5FYJjUYRUmU5RnNUcGFGNlk/view?usp=sharing)
