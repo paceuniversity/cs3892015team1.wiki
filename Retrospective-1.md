@@ -29,6 +29,12 @@ We should stop communicate by email and put in practice a more effective way of 
 
 Keep refactoring the code and find the best solutions for storing data and other concerns.
 
+#### What are some challenges that the team faced?
+
+No one on the team had previous experience with Android development. We were able to find tutorials that showed us how to do many of the things that we needed to do, but we still faced challenges with that and were surprised by some of the nuances of Android, in particular how images are saved and turned around. We also faced challenges deciding on an effective way to store the images with the associated words, and found that Android phones do indeed use mySQL databases within the phone to store data that can be used by apps. Implementing this data storage method will be challenging.
+
+Another major challenge faced by the team that was fully anticipated, is that we are all busy students. Three of us work nearly full-time besides being students finishing our last semester. Two of us work as programmers most days of the week, and are using the agile process at work, meaning that we already have scrums and sprints to attend to. We do our best to the time that we have budgeted for this class to work on this app.
+
 ## Evolution of Product Backlog
 
 The Product Backlog did not change.
