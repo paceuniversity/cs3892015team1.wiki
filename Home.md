@@ -74,6 +74,8 @@
 
 [Scrum Meeting - 4/7](https://docs.google.com/document/d/1GLERdubFcvaotTc7KdcWNjfFIt6wQRiPq8yl2gWlHXY/edit?usp=sharing)
 
+[Scrum Meeting - 4/14](https://docs.google.com/document/d/19o_iIyXLaaVYNAVFs7_MRF-5xHS2R15FXj7XaSkZuAc/edit?usp=sharing)
+
 ## Sprint Planning
 
 [Sprint 1](https://docs.google.com/document/d/1s0Z6ql-jRxsqnUQnmATceW77XeGJEMUlJi7hg6ofZPI)
