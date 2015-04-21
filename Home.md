@@ -92,7 +92,7 @@
 [Retrospective](https://github.com/paceuniversity/cs3892015team1/wiki/Retrospective-1)
 
 #### Sprint 2
-[Retrospective](https://docs.google.com/document/d/1vYuS0j-5sZ_JVoeaDg4jIsKogZSIzKstEOnEaSNOOmQ/edit?usp=sharing)
+[Retrospective](https://github.com/paceuniversity/cs3892015team1/wiki/Retrospective-2)
 
 ## Testing
 
