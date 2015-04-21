@@ -16,13 +16,13 @@ This pace keeps us on target to spend the remaining sprint on 3 more user storie
 
 Planned: 3
 
-Implemented: 3
+Implemented: 2.5
 
 ## Velocity
 
 Planned: 27
 
-Actual: 27
+Actual: 24
 
 ## Sprint Retrospective 
 
