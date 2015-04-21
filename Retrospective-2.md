@@ -58,7 +58,7 @@ The Product Backlog did not change, except for the user stories being completed.
 
 ## Burndown chart for the sprint
 
-[Click Here]
+[Click Here](https://docs.google.com/spreadsheets/d/1FdU5Ac0A7MrTfwBT65MfgqMtRISyfx0ouCcXUvXYgzo/edit?usp=sharing)
 
 ## Statistics from GitHub
 
