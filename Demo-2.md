@@ -6,8 +6,10 @@ Our application allows the parent to take a picture, then they are able to save 
 
 ## Video Demo
 
-[Click here](https://youtu.be/nv3M4Uz-CqU)
+[Quiz Interface](https://youtu.be/nv3M4Uz-CqU)
+
+[Parent Interface](https://drive.google.com/file/d/0B8LlFjUtoO83SDFxSWVKSEV4b1k/view?usp=sharing)
 
 ## Apk
 
-[APK]
+[Parent Interface](https://drive.google.com/file/d/0B8LlFjUtoO83czZvOGpEbTlXdzA/view?usp=sharing)
