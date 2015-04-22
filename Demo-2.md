@@ -6,7 +6,7 @@ Our application allows the parent to take a picture, then they are able to save 
 
 ## Video Demo
 
-[Click here]
+[Click here](https://youtu.be/nv3M4Uz-CqU)
 
 ## Apk
 
