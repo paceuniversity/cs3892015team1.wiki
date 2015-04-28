@@ -81,6 +81,7 @@
 #### Sprint 3
 
 [Scrum Meeting - 4/23](https://docs.google.com/document/d/1rp4b7JE1IBeH0hZ4SBwGvxZpG73pJPpo5v1GTKuFMPo/edit)
+[Scrum Meeting - 4/28](https://docs.google.com/document/d/1vxs12Bm73XtHkmGWalYXJubdwTOE84IsdYsj71ZcKqc/edit?usp=sharing)
 
 ## Sprint Planning
 
