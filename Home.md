@@ -113,7 +113,7 @@ The "wrong answer" horn sound is located [here](https://www.sounddogs.com/sound-
 [Retrospective](https://github.com/paceuniversity/cs3892015team1/wiki/Retrospective-2)
 
 #### Sprint 3
-[Demo]
+[Demo](https://github.com/paceuniversity/cs3892015team1/wiki/Demo-3)
 
 [Retrospective](https://github.com/paceuniversity/cs3892015team1/wiki/Retrospective-3)
 
