@@ -63,6 +63,12 @@
 ## Content
 [APK](https://drive.google.com/file/d/0B4fH5FYJjUYRM2MwOUlSdTExZTg/view?usp=sharing)
 
+Sound files:
+
+The "correct answer" chime sound is located [here](http://www.orangefreesounds.com/correct-answer-sound-effect/) and is protected by the Attribution-NonCommercial 4.0 Internation License.
+
+The "wrong answer" horn sound is located [here](https://www.sounddogs.com/sound-file/cartoons-buzz-cu-very-quick-horn-blast--sound-id-327421#) and usage is permitted under the website's End User License Agreement.
+
 ## Scrums
 
 #### Sprint 1
